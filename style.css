@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: #f8f9fa;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background: #1e3d59;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  align-items: center;
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+header nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 5%;
+  background: white;
+}
+
+.hero-text {
+  max-width: 60%;
+}
+
+.login-box {
+  background: #f1f1f1;
+  padding: 1.5rem;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+}
+
+.login-box input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+.login-box button {
+  background: #1e3d59;
+  color: white;
+  border: none;
+  padding: 8px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ACTUS */
+.actus {
+  padding: 2rem 5%;
+  background: #eef2f7;
+}
+
+.actus .cards {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+}
+
+.card {
+  min-width: 200px;
+  height: 120px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* KORRID */
+.korrid-start {
+  padding: 2rem 5%;
+  text-align: center;
+}
+
+.bubbles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.bubbles span {
+  background: #1e3d59;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+
+/* RESEAUX */
+.reseaux {
+  padding: 2rem 5%;
+  text-align: center;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 2rem;
+  color: #1e3d59;
+}
+
+/* CLASSES */
+.classes {
+  padding: 2rem 5%;
+  background: #eef2f7;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+/* FONDATEUR */
+.fondateur {
+  padding: 2rem 5%;
+}
+
+.fondateur .bio {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.fondateur .photo {
+  width: 80px;
+  height: 80px;
+  background: #ccc;
+  border-radius: 50%;
+}
+
+/* FOOTER */
+footer {
+  background: #1e3d59;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
